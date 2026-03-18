@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"org.legstar.cobol.maven.plugin","l":"BeanGeneratorMojo"},{"p":"org.legstar.cobol.maven.plugin","l":"JaxbGeneratorMojo"},{"p":"org.legstar.cobol.maven.plugin","l":"JsonGeneratorMojo"},{"p":"org.legstar.cobol.maven.plugin","l":"LegstarMojoBase"}];updateSearchResults();

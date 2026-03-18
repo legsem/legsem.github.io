@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"org.legstar.cobol.generator","l":"org.legstar.cobol.bean.generator"},{"m":"org.legstar.cobol.generator","l":"org.legstar.cobol.generator"},{"m":"org.legstar.cobol.generator","l":"org.legstar.cobol.generator.model"}];updateSearchResults();

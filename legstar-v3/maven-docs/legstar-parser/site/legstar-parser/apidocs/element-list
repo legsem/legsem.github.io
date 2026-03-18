@@ -1,0 +1,3 @@
+module:org.legstar.cobol.parser
+org.legstar.cobol.copybook.parser
+org.legstar.cobol.data.entry

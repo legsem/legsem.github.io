@@ -1,0 +1,4 @@
+module:org.legstar.cobol.generator
+org.legstar.cobol.bean.generator
+org.legstar.cobol.generator
+org.legstar.cobol.generator.model
