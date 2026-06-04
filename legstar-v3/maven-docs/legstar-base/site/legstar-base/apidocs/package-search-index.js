@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"org.legstar.cobol.base","l":"org.legstar.cobol.annotation"},{"m":"org.legstar.cobol.base","l":"org.legstar.cobol.utils"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"org.legstar.cobol.base","l":"org.legstar.cobol.annotation"},{"m":"org.legstar.cobol.base","l":"org.legstar.cobol.io"},{"m":"org.legstar.cobol.base","l":"org.legstar.cobol.utils"}];updateSearchResults();

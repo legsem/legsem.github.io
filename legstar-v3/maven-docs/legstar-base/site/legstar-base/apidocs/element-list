@@ -1,3 +1,4 @@
 module:org.legstar.cobol.base
 org.legstar.cobol.annotation
+org.legstar.cobol.io
 org.legstar.cobol.utils
