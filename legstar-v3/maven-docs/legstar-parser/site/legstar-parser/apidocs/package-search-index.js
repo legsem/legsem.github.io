@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"org.legstar.cobol.parser","l":"org.legstar.cobol.copybook.parser"},{"m":"org.legstar.cobol.parser","l":"org.legstar.cobol.data.entry"}];updateSearchResults();

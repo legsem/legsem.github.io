@@ -1,1 +1,0 @@
-moduleSearchIndex = [{"l":"org.legstar.cobol.maven.plugin"}];updateSearchResults();
